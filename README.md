@@ -2,9 +2,9 @@
      Upload README.md and both SVG files to the root of pabotido/pabotido.
      GitHub chooses the SVG matching your appearance setting. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile-light.svg">
-  <img src="./profile-dark.svg" width="100%" alt="Pabotido — software engineering and creative design. Roadmap: Go and TypeScript, distributed systems, data and infrastructure, product-minded architecture. Stack: C, C++, C#, Java, Python, T-SQL, HTML, CSS, JavaScript, Firebase, MongoDB, Go, TypeScript, Git, GitHub, Photoshop, Adobe and Canva.">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg?v=wave2">
+  <source media="(prefers-color-scheme: light)" srcset="./profile-light.svg?v=wave2">
+  <img src="./profile-dark.svg?v=wave2" width="100%" alt="Pabotido — software engineering and creative design. Roadmap: Go and TypeScript, distributed systems, data and infrastructure, product-minded architecture. Stack: C, C++, C#, Java, Python, T-SQL, HTML, CSS, JavaScript, Firebase, MongoDB, Go, TypeScript, Git, GitHub, Photoshop, Adobe and Canva.">
 </picture>
 
 <!-- Real, live statistics. No hard-coded contribution counts. -->
