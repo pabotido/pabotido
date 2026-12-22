@@ -1,92 +1,49 @@
-<h1 align="center">Hi there, I'm pabotido! 👋</h1>
+<!-- pabotido · Retro LED profile
+     Upload README.md and both SVG files to the root of pabotido/pabotido.
+     GitHub chooses the SVG matching your appearance setting. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile-light.svg">
+  <img src="./profile-dark.svg" width="100%" alt="Pabotido — software engineering and creative design. Roadmap: Go and TypeScript, distributed systems, data and infrastructure, product-minded architecture. Stack: C, C++, C#, Java, Python, T-SQL, HTML, CSS, JavaScript, Firebase, MongoDB, Go, TypeScript, Git, GitHub, Photoshop, Adobe and Canva.">
+</picture>
+
+<!-- Real, live statistics. No hard-coded contribution counts. -->
+### `$ git status`
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pabotido&icon=eye&color=007acc&style=flat-square" alt="pabotido" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pabotido&amp;show_icons=true&amp;hide_border=false&amp;border_color=4b3025&amp;bg_color=1b1513&amp;title_color=ff7945&amp;icon_color=ffc17c&amp;text_color=f5ddc6">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=pabotido&amp;show_icons=true&amp;hide_border=false&amp;border_color=dbbda1&amp;bg_color=fff9ef&amp;title_color=b84422&amp;icon_color=ae5a31&amp;text_color=4d2b20">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=pabotido&amp;show_icons=true&amp;hide_border=false&amp;border_color=4b3025&amp;bg_color=1b1513&amp;title_color=ff7945&amp;icon_color=ffc17c&amp;text_color=f5ddc6" alt="GitHub stats for pabotido">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=pabotido&amp;background=1b1513&amp;border=4b3025&amp;ring=ff7945&amp;fire=ffc17c&amp;currStreakLabel=ff7945&amp;currStreakNum=f5ddc6&amp;sideNums=f5ddc6&amp;sideLabels=f5ddc6&amp;dates=b59986">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=pabotido&amp;background=fff9ef&amp;border=dbbda1&amp;ring=b84422&amp;fire=ae5a31&amp;currStreakLabel=b84422&amp;currStreakNum=4d2b20&amp;sideNums=4d2b20&amp;sideLabels=4d2b20&amp;dates=88604b">
+    <img width="48%" src="https://streak-stats.demolab.com/?user=pabotido&amp;background=1b1513&amp;border=4b3025&amp;ring=ff7945&amp;fire=ffc17c&amp;currStreakLabel=ff7945&amp;currStreakNum=f5ddc6&amp;sideNums=f5ddc6&amp;sideLabels=f5ddc6&amp;dates=b59986" alt="GitHub contribution streak">
+  </picture>
 </p>
 
 <p align="center">
-  A passionate developer exploring the endless possibilities of software engineering and design. 🚀
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pabotido&amp;layout=compact&amp;hide_border=false&amp;border_color=4b3025&amp;bg_color=1b1513&amp;title_color=ff7945&amp;text_color=f5ddc6">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pabotido&amp;layout=compact&amp;hide_border=false&amp;border_color=dbbda1&amp;bg_color=fff9ef&amp;title_color=b84422&amp;text_color=4d2b20">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pabotido&amp;layout=compact&amp;hide_border=false&amp;border_color=4b3025&amp;bg_color=1b1513&amp;title_color=ff7945&amp;text_color=f5ddc6" alt="Most-used languages in public repositories">
+  </picture>
+</p>
+
+### `$ ls links/`
+
+<p align="center">
+  <a href="https://github.com/pabotido?tab=repositories"><img src="https://img.shields.io/badge/Repositories-4B3025?style=for-the-badge&amp;logo=github&amp;logoColor=FFC17C" alt="Repositories"></a>
+  <a href="https://discord.gg/tinuonghehe"><img src="https://img.shields.io/badge/Discord-4B3025?style=for-the-badge&amp;logo=discord&amp;logoColor=FFC17C" alt="Discord"></a>
+  <a href="https://stackoverflow.com/users/27254876"><img src="https://img.shields.io/badge/Stack_Overflow-4B3025?style=for-the-badge&amp;logo=stackoverflow&amp;logoColor=FFC17C" alt="Stack Overflow"></a>
+  <a href="mailto:ticcito95@gmail.com"><img src="https://img.shields.io/badge/Email-4B3025?style=for-the-badge&amp;logo=gmail&amp;logoColor=FFC17C" alt="Email"></a>
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/tinuonghehe" target="_blank"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://stackoverflow.com/users/27254876" target="_blank"><img src="https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white" alt="Stack Overflow"></a>
-  <a href="mailto:ticcito95@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://paypal.me/pabotido">Support my work</a>
+  &nbsp;·&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=pabotido&amp;label=Profile%20views&amp;color=b84422&amp;style=flat-square" alt="Profile views">
 </p>
 
----
-
-## 🎯 Strategic Roadmap & Long-term Goals
-
-> "The best way to predict the future is to invent it." 
-
-I don't just write code; I aim to build resilient, scalable, and high-performance software ecosystems. My technical journey is driven by a deep curiosity for system internals and a passion for seamless user experiences.
-
-### 🗺️ Technical Horizon (Where I am Heading)
-- 🏗️ **Distributed Systems & High Availability:** Mastering **Go** and advanced microservices patterns to build systems that can handle millions of concurrent requests with minimal latency.
-- 🗄️ **Data Engineering & Polyglot Persistence:** Moving beyond simple CRUD operations to master hybrid database architectures (combining **SQL Server** for relational integrity and **MongoDB** for high-throughput unstructured data).
-- 🔐 **System Performance & Security:** Leveraging my foundational roots in **C/C++** and **Java** to deeply understand memory management, multi-threading, and building secure-by-design software.
-- 🎨 **Engineering Meets Aesthetics:** Fusing my technical stack with my passion for graphic design (**Adobe Suite**) to pioneer the role of a Product Engineer—someone who bridges the gap between complex system architecture and pixel-perfect UX.
-
-### 🚀 Ultimate Milestones
-* [ ] Architecting and deploying a cloud-native, production-grade microservices platform from scratch.
-* [ ] Contributing to core open-source projects in the Go and backend infrastructure ecosystem.
-* [ ] Designing a complete, automated DevOps pipeline (CI/CD, Docker/Kubernetes) for secure, zero-downtime deployments.
-* [ ] Becoming a Tech Lead / Solution Architect capable of solving complex, large-scale enterprise problems.
-
-## 💻 Tech Stack
-
-### 🚀 Core Languages & Backend
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![T-SQL](https://img.shields.io/badge/T--SQL-%2300758F.svg?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black)
-
-### 🌐 Frontend & Web Technologies
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-
-### 📈 Currently Focusing & Deep Learning 📚
-> I am actively levelling up these technologies for my upcoming target projects:
-
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-
-### 🎨 Design & Tools
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=pabotido&theme=vue-dark&hide_border=true&include_all_commits=false&count_private=false" alt="pabotido's stats" /><br/><br/>
-  <img src="https://streak-stats.demolab.com/?user=pabotido&theme=vue-dark&hide_border=true" alt="GitHub Streak" /><br/><br/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=pabotido&theme=vue-dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
-</p>
-
-### 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=pabotido&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="Trophies" />
-</p>
-
-### ✍️ Random Dev Quote
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote" />
-</p>
-
----
-
-## 💰 Support Me
-If you like what I do, feel free to support my journey!
-
-[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/pabotido)
+<p align="center"><sub>Keep learning. Keep building.</sub></p>
