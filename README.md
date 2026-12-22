@@ -51,22 +51,22 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pabotido&amp;show_icons=true&amp;hide_border=false&amp;border_color=4b3025&amp;bg_color=1b1513&amp;title_color=ff7945&amp;icon_color=ffc17c&amp;text_color=f5ddc6">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=pabotido&amp;show_icons=true&amp;hide_border=false&amp;border_color=dbbda1&amp;bg_color=fff9ef&amp;title_color=b84422&amp;icon_color=ae5a31&amp;text_color=4d2b20">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=pabotido&amp;show_icons=true&amp;hide_border=false&amp;border_color=4b3025&amp;bg_color=1b1513&amp;title_color=ff7945&amp;icon_color=ffc17c&amp;text_color=f5ddc6" alt="GitHub stats for pabotido">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pabotido&amp;show_icons=true&amp;card_width=460&amp;line_height=20&amp;hide_border=false&amp;border_color=4b3025&amp;bg_color=1b1513&amp;title_color=ff7945&amp;icon_color=ffc17c&amp;text_color=f5ddc6&amp;disable_animations=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=pabotido&amp;show_icons=true&amp;card_width=460&amp;line_height=20&amp;hide_border=false&amp;border_color=dbbda1&amp;bg_color=fff9ef&amp;title_color=b84422&amp;icon_color=ae5a31&amp;text_color=4d2b20&amp;disable_animations=true">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=pabotido&amp;show_icons=true&amp;card_width=460&amp;line_height=20&amp;hide_border=false&amp;border_color=4b3025&amp;bg_color=1b1513&amp;title_color=ff7945&amp;icon_color=ffc17c&amp;text_color=f5ddc6&amp;disable_animations=true" alt="GitHub stats for pabotido">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=pabotido&amp;background=1b1513&amp;border=4b3025&amp;ring=ff7945&amp;fire=ffc17c&amp;currStreakLabel=ff7945&amp;currStreakNum=f5ddc6&amp;sideNums=f5ddc6&amp;sideLabels=f5ddc6&amp;dates=b59986">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=pabotido&amp;background=fff9ef&amp;border=dbbda1&amp;ring=b84422&amp;fire=ae5a31&amp;currStreakLabel=b84422&amp;currStreakNum=4d2b20&amp;sideNums=4d2b20&amp;sideLabels=4d2b20&amp;dates=88604b">
-    <img width="48%" src="https://streak-stats.demolab.com/?user=pabotido&amp;background=1b1513&amp;border=4b3025&amp;ring=ff7945&amp;fire=ffc17c&amp;currStreakLabel=ff7945&amp;currStreakNum=f5ddc6&amp;sideNums=f5ddc6&amp;sideLabels=f5ddc6&amp;dates=b59986" alt="GitHub contribution streak">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pabotido&amp;layout=compact&amp;langs_count=6&amp;card_width=460&amp;hide_border=false&amp;border_color=4b3025&amp;bg_color=1b1513&amp;title_color=ff7945&amp;text_color=f5ddc6&amp;disable_animations=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pabotido&amp;layout=compact&amp;langs_count=6&amp;card_width=460&amp;hide_border=false&amp;border_color=dbbda1&amp;bg_color=fff9ef&amp;title_color=b84422&amp;text_color=4d2b20&amp;disable_animations=true">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pabotido&amp;layout=compact&amp;langs_count=6&amp;card_width=460&amp;hide_border=false&amp;border_color=4b3025&amp;bg_color=1b1513&amp;title_color=ff7945&amp;text_color=f5ddc6&amp;disable_animations=true" alt="Most-used languages in public repositories">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pabotido&amp;layout=compact&amp;hide_border=false&amp;border_color=4b3025&amp;bg_color=1b1513&amp;title_color=ff7945&amp;text_color=f5ddc6">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pabotido&amp;layout=compact&amp;hide_border=false&amp;border_color=dbbda1&amp;bg_color=fff9ef&amp;title_color=b84422&amp;text_color=4d2b20">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pabotido&amp;layout=compact&amp;hide_border=false&amp;border_color=4b3025&amp;bg_color=1b1513&amp;title_color=ff7945&amp;text_color=f5ddc6" alt="Most-used languages in public repositories">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=pabotido&amp;card_width=930&amp;card_height=170&amp;background=1b1513&amp;border=4b3025&amp;ring=ff7945&amp;fire=ffc17c&amp;currStreakLabel=ff7945&amp;currStreakNum=f5ddc6&amp;sideNums=f5ddc6&amp;sideLabels=f5ddc6&amp;dates=b59986">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=pabotido&amp;card_width=930&amp;card_height=170&amp;background=fff9ef&amp;border=dbbda1&amp;ring=b84422&amp;fire=ae5a31&amp;currStreakLabel=b84422&amp;currStreakNum=4d2b20&amp;sideNums=4d2b20&amp;sideLabels=4d2b20&amp;dates=88604b">
+    <img width="99%" src="https://streak-stats.demolab.com/?user=pabotido&amp;card_width=930&amp;card_height=170&amp;background=1b1513&amp;border=4b3025&amp;ring=ff7945&amp;fire=ffc17c&amp;currStreakLabel=ff7945&amp;currStreakNum=f5ddc6&amp;sideNums=f5ddc6&amp;sideLabels=f5ddc6&amp;dates=b59986" alt="GitHub contribution streak">
   </picture>
 </p>
 
@@ -86,4 +86,5 @@
 </p>
 
 <p align="center"><sub>Keep learning. Keep building.</sub></p>
+
 
