@@ -7,6 +7,45 @@
   <img src="./profile-dark.svg?v=wave2" width="100%" alt="Pabotido — software engineering and creative design. Roadmap: Go and TypeScript, distributed systems, data and infrastructure, product-minded architecture. Stack: C, C++, C#, Java, Python, T-SQL, HTML, CSS, JavaScript, Firebase, MongoDB, Go, TypeScript, Git, GitHub, Photoshop, Adobe and Canva.">
 </picture>
 
+### `$ ls projects/`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/pabotido/pabotido.github.io">Enterprise Corporate Portal</a></strong><br>
+      <sub>FOUNDATION · IN DEVELOPMENT</sub><br><br>
+      Internal enterprise portal with authentication, role-based access, organization management and dashboards.<br><br>
+      <code>Next.js</code> <code>NestJS</code> <code>TypeScript</code><br>
+      <code>PostgreSQL</code> <code>Prisma</code> <code>Redis</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/pabotido/XuanPhuJewelry">Xuan Phu Gold</a></strong><br>
+      <sub>FULL-STACK E-COMMERCE</sub><br><br>
+      Jewelry storefront and admin dashboard with product, user and order management.<br><br>
+      <code>Node.js</code> <code>Express</code> <code>SQL Server</code><br>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/pabotido/ManagerWallet">ManagerWallet</a></strong><br>
+      <sub>DESKTOP APP · CHATBOT</sub><br><br>
+      Personal finance tracker with a Telegram bot, transaction history and a Swing admin interface.<br><br>
+      <code>Java</code> <code>Swing</code><br>
+      <code>Telegram Bot API</code> <code>SQL Server</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/pabotido/quizz">DOCX Quiz</a></strong><br>
+      <sub>CLIENT-SIDE LEARNING TOOL</sub><br><br>
+      Turn Word documents into interactive quizzes with shuffled answers, instant feedback and scoring.<br><br>
+      <code>JavaScript</code> <code>Mammoth.js</code><br>
+      <code>HTML</code> <code>CSS</code>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://github.com/pabotido?tab=repositories">Explore all repositories</a></p>
+
 <!-- Real, live statistics. No hard-coded contribution counts. -->
 ### `$ git status`
 
@@ -47,3 +86,4 @@
 </p>
 
 <p align="center"><sub>Keep learning. Keep building.</sub></p>
+
