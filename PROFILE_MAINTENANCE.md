@@ -9,6 +9,7 @@ design works with GitHub's light and dark themes.
 | `profile-dark.svg` | Animated dark theme |
 | `profile-light.svg` | Animated light theme |
 | `check_profile.py` | Offline validation for the profile banner |
+| `test_check_profile.py` | Regression tests for the validator |
 
 ## Before updating the profile
 
@@ -22,6 +23,7 @@ design works with GitHub's light and dark themes.
 
    ```bash
    python3 check_profile.py
+   python3 -m unittest -v test_check_profile
    ```
 
 4. Preview the README on GitHub in both appearance modes. Check the
@@ -30,7 +32,7 @@ design works with GitHub's light and dark themes.
 
 The validator catches missing local banner files, malformed SVGs,
 missing internal SVG references, inconsistent theme view boxes and
-missing SVG animation. It does not test GitHub's rendering behavior or
+missing SVG animation, duplicate theme sources and fallback image mismatches. It does not test GitHub's rendering behavior or
 availability of external statistics services, so visual checks remain
 important.
 
