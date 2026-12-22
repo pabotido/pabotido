@@ -15,7 +15,7 @@ from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree
 
 SVG_NS = "{http://www.w3.org/2000/svg}"
-ANIMATION_TAGS = {"animate", "animateTransform", "animateMotion", "set"}
+ANIMATION_TAGS = {f"{SVG_NS}{kind}" for kind in ("animate", "animateTransform", "animateMotion", "set")}
 THEMES = {"dark", "light"}
 
 
@@ -81,7 +81,7 @@ def validate_svg(file: Path) -> tuple[list[str], tuple[float, float, float, floa
         if ref not in ids:
             errors.append(f"{name}: missing accessibility label #{ref}")
 
-    if not any(tag.tag in {f"{SVG_NS}{kind}" for kind in ANIMATION_TAGS} for tag in tags):
+    if not any(tag.tag in ANIMATION_TAGS for tag in tags):
         errors.append(f"{name}: no SVG animation elements found")
 
     for tag in tags:
@@ -93,8 +93,10 @@ def validate_svg(file: Path) -> tuple[list[str], tuple[float, float, float, floa
             for ref in re.findall(r"url\(\s*#([^\s)]+)\s*\)", value):
                 if ref not in ids:
                     errors.append(f"{name}: missing referenced element #{ref}")
-            if tag.tag == f"{SVG_NS}image" and attribute.rsplit("}", 1)[-1] == "href":
-                if not value.startswith(("data:", "#")):
+            if attribute.rsplit("}", 1)[-1] == "href":
+                if value.startswith("#") and value[1:] not in ids:
+                    errors.append(f"{name}: missing referenced element {value}")
+                if tag.tag == f"{SVG_NS}image" and not value.startswith(("data:", "#")):
                     errors.append(f"{name}: embedded image must be self-contained")
 
     return errors, viewbox
@@ -113,8 +115,10 @@ def validate(root: Path) -> list[str]:
         return ["README.md: no picture elements found"]
 
     theme_assets: dict[str, Path] = {}
-    if not any(tag == "img" for tag, _ in parser.pictures[0]):
-        errors.append("README.md: banner is missing its fallback image")
+    fallback_assets: list[Path] = []
+    fallback_count = sum(tag == "img" for tag, _ in parser.pictures[0])
+    if fallback_count != 1:
+        errors.append("README.md: banner must have exactly one fallback image")
     for tag, attrs in parser.pictures[0]:
         source = attrs.get("srcset") if tag == "source" else attrs.get("src")
         if not source:
@@ -133,16 +137,26 @@ def validate(root: Path) -> list[str]:
         if not asset.is_file():
             errors.append(f"README.md: missing local asset {asset.name}")
         if tag == "source":
-            match = re.search(r"prefers-color-scheme:\s*(dark|light)", attrs.get("media", ""))
+            match = re.search(r"prefers-color-scheme:\s*(dark|light)", attrs.get("media") or "")
             if match:
-                theme_assets[match.group(1)] = asset
-        elif not attrs.get("alt", "").strip():
-            errors.append("README.md: profile banner is missing alternative text")
+                theme = match.group(1)
+                if theme in theme_assets:
+                    errors.append(f"README.md: duplicate {theme} theme source")
+                else:
+                    theme_assets[theme] = asset
+        else:
+            fallback_assets.append(asset)
+            if not (attrs.get("alt") or "").strip():
+                errors.append("README.md: profile banner is missing alternative text")
 
     if set(theme_assets) != THEMES:
         errors.append("README.md: both light and dark theme sources are required")
     elif theme_assets["dark"] == theme_assets["light"]:
         errors.append("README.md: light and dark themes must use different SVGs")
+
+    for fallback in fallback_assets:
+        if fallback not in theme_assets.values():
+            errors.append("README.md: fallback image must match one of the two theme SVGs")
 
     boxes = {}
     for theme, asset in theme_assets.items():
