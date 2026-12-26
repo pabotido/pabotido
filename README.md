@@ -19,8 +19,8 @@
       <code>PostgreSQL</code> <code>Prisma</code> <code>Redis</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/pabotido/XuanPhuJewelry">Xuan Phu Gold</a></strong><br>
-      <sub>FULL-STACK E-COMMERCE</sub><br><br>
+      <strong>Xuan Phu Gold</strong><br>
+      <sub>🔒 PRIVATE PROJECT · FULL-STACK E-COMMERCE</sub><br><br>
       Jewelry storefront and admin dashboard with product, user and order management.<br><br>
       <code>Node.js</code> <code>Express</code> <code>SQL Server</code><br>
       <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
